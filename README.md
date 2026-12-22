@@ -88,7 +88,7 @@
       </a>
     </td>
     <td>
-      <a href="https://play.google.com/store/apps/developer?id=4692407749331357887">
+      <a href="https://play.google.com/store/apps/dev?id=4692407749331357887">
         <img align="left" src="https://img.shields.io/badge/Google_Play-FF5151?style=for-the-badge&logo=google-play&logoColor=white" />
       </a>
     </td>
